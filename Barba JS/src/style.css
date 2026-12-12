@@ -1,0 +1,25 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Oswald", sans-serif;
+}
+
+body {
+  background-color: black;
+}
+
+nav,footer{
+  font-size: 5rem;
+  color: rgb(133, 4, 4);
+}
+
+h1{
+  font-size: 3rem;
+  color: white;
+}
+
+a {
+  color: white;
+  font-size: 3rem;
+}

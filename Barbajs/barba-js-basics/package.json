@@ -1,5 +1,5 @@
 {
-  "name": "barba-js",
+  "name": "barba-js-basics",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "vite": "^8.3.6"
+    "vite": "^8.4.0"
   },
   "dependencies": {
     "@barba/core": "^2.10.3"

@@ -1,0 +1,17 @@
+{
+  "name": "pulse-radio",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.3"
+  },
+  "dependencies": {
+    "animejs": "^5.0.1"
+  }
+}

@@ -1,0 +1,55 @@
+﻿<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f4ea">
+  <title>Pulse Radio — Listening Room</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;500;650;800&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <header><a class="wordmark" href="./" aria-label="Pulse Radio home"><span class="mark"
+        aria-hidden="true">◖◖◖</span>PULSE RADIO</a><span class="room">Listening room</span></header>
+  <main>
+    <section class="sleeve" aria-label="Channel artwork">
+      <div class="sleeve-top"><span>PULSE PRESSINGS</span><span id="catalog">PR—001</span></div>
+      <div class="vinyl" aria-hidden="true">
+        <div class="label"><span>PR</span></div>
+      </div>
+      <div class="cover">
+        <div class="stripes" aria-hidden="true"></div>
+        <h1 id="cover-title">Soft<br>Focus</h1>
+      </div>
+      <div class="sleeve-bottom"><span id="genre">Ambient</span><span>Stereo / LP</span></div>
+    </section>
+    <section class="console" aria-label="Radio player">
+      <div class="dial"><span>Selected frequency</span><strong><output id="frequency">88.4</output>
+          <small>FM</small></strong>
+        <div class="scale" aria-hidden="true"><i></i></div>
+      </div>
+      <div class="now">
+        <h2 id="title">Soft Focus</h2>
+        <p id="description">Slow keys and warm bass for the hours before the city wakes.</p>
+      </div>
+      <button class="play" type="button"><span class="play-icon" aria-hidden="true">▶</span><span id="transport">Play
+          station</span><span class="meter" aria-hidden="true"></span></button>
+      <section class="selector">
+        <h3>Tune a channel</h3>
+        <div id="channels"></div>
+      </section>
+      <label class="volume">Volume <input type="range" min="0" max="100" value="48"><output
+          id="level">48%</output></label>
+      <p id="message" role="status"></p>
+    </section>
+  </main>
+  <footer><b>Pulse Radio</b><span>Independent electronic transmissions</span></footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

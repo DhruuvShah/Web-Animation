@@ -1,66 +1,29 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Anime JS Basics</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111210">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=DM+Sans:wght@400;500;600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+  <title>Form / Field — Motion studies</title>
 </head>
-
-<body>
-  <div id="app">
-    <div class="dummy-page"></div>
-    <div class="dummy-page">
-      <img class="logo"
-        src="https://images.unsplash.com/photo-1785970968425-334741185e10?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-        alt="Yellow smiling face emoji" />
-    </div>
-    <div class="dummy-page"></div>
-    <!-- <div class="dummy-page"></div>
-    <div class="box"></div>
-    <div class="dummy-page"></div> -->
-    <!-- <div class="landing-page">
-      <div class="image-div">
-        <img
-          src="https://images.unsplash.com/photo-1785970968425-334741185e10?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-          alt="">
-      </div>
-      <div class="title-div">
-        <h1>
-          <span>A</span>
-          <span>N</span>
-          <span>I</span>
-          <span>M</span>
-          <span>E</span>
-        </h1>
-      </div>
-    </div> -->
-    <!-- <div class="box box0"></div>
-      <div class="box box1"></div>
-      <div class="box box2"></div>
-      <div class="box box3"></div> -->
-    <!-- <div class="ball"></div> -->
-    <!-- <img
-        class="logo"
-        src="/smiley.webp"
-        alt="Yellow smiling face emoji"
-      /> -->
-    <!-- <button class="button dont">Don't click</button> -->
-    <!-- <button class="button rotate">Rotate Me</button> -->
-    <!-- <main class="stagger-exercise">
-      <h1>Staggered List</h1>
-      <ul class="stagger-list">
-        <li class="stagger-item">Item 1</li>
-        <li class="stagger-item">Item 2</li>
-        <li class="stagger-item">Item 3</li>
-        <li class="stagger-item">Item 4</li>
-        <li class="stagger-item">Item 5</li>
-        <li class="stagger-item">Item 6</li>
-      </ul>
-    </main> -->
+<body id="top">
+<header><a class="brand" href="#top"><b aria-hidden="true">◒</b> Form / Field</a><nav><a href="#studies">Study index ↘</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="title">
+  <div class="intro"><small><i></i> Interactive motion archive</small>
+    <h1 id="title"><span>Form</span><em>in motion.</em></h1>
+    <p>A collection of kinetic studies exploring timing, rhythm and the way simple shapes move.</p>
+    <a class="action" href="#studies">Explore the studies <strong>↓</strong></a>
   </div>
-  <script type="module" src="/src/main.js"></script>
-</body>
-
-</html>
+  <figure><canvas aria-label="A twisting tower of polished copper rings"></canvas>
+    <figcaption><span>Fig. 01 / Helix</span><button id="motion">Pause motion</button></figcaption>
+  </figure>
+</section>
+<section id="studies"><h2>Motion <em>studies.</em></h2><div class="grid"></div></section>
+</main>
+<footer><a class="brand" href="#top">Form / Field</a><small>Built with Anime.js</small><a href="#top">Back to top ↑</a></footer>
+<script type="module" src="/src/main.js"></script>
+</body></html>

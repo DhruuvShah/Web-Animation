@@ -2,45 +2,60 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GSAP Basics to Advance</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e6">
+  <title>Pull Proof — Two-ink print studio</title>
+  <script type="module" src="/src/main.js"></script>
 </head>
 
 <body>
-  <div id="app">
-    <div class="hero-section"></div>
-    <div class="hero-section scroll-element">
-      <div class="image-div">
-        <img
-          src="https://images.unsplash.com/photo-1785970942443-267736041d63?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-          alt="hero-bg" />
+  <header class="bar"><a class="brand" href="#top"><i aria-hidden="true"></i> Pull Proof</a>
+    <nav aria-label="Studio"><a href="#top">Specimens</a><a href="#press">Pressroom ↘</a></nav>
+  </header>
+  <main id="top">
+    <section class="workbench" aria-labelledby="title">
+      <div class="intro">
+        <p class="kicker"><span></span> Independent print studio</p>
+        <h1 id="title">Pull<br><em>Proof.</em></h1>
+        <p class="lede">Two inks. One sheet. Pick a study in optical rhythm and pull an impression of your own.</p>
+        <fieldset>
+          <legend>Choose a specimen</legend>
+          <button type="button" data-study="0" aria-pressed="true">01 &nbsp; Fold</button>
+          <button type="button" data-study="1" aria-pressed="false">02 &nbsp; Tide</button>
+          <button type="button" data-study="2" aria-pressed="false">03 &nbsp; Orbit</button>
+        </fieldset>
+        <a class="action" href="#press">Take it to the press <span>↓</span></a>
       </div>
-    </div>
-    <div class="hero-section"></div>
-    <!-- <section class="loader">
-      <div class="loader-count">
-        <h2>0%</h2>
+      <figure class="display">
+        <div class="mat"><canvas id="preview" width="720" height="900"
+            aria-label="Fold, a two-ink optical poster"></canvas></div>
+        <figcaption><span id="caption">01 / Fold study</span><span>Two-colour edition</span></figcaption>
+      </figure>
+    </section>
+    <section id="press" aria-labelledby="press-title">
+      <div class="press-inner">
+        <div class="instructions">
+          <p class="kicker"><span></span> Pressroom</p>
+          <h2 id="press-title">Into<br><em>register.</em></h2>
+          <p>Each colour lands in a separate pass. Align the two plates with the registration control, then pull your
+            print.</p>
+          <div class="registration-lens">
+            <label for="register">Plate registration <output id="percentage" for="register">0%</output></label>
+            <input id="register" type="range" min="0" max="100" value="0">
+          </div>
+          <button class="action" id="pull">Pull impression <span>↗</span></button>
+          <button id="save" hidden>Save print · PNG ↓</button>
+          <p role="status" id="status"></p>
+        </div>
+        <figure class="press-bed"><canvas width="720" height="900" id="proof"
+            aria-label="Live colour separation"></canvas>
+          <figcaption id="stock"></figcaption>
+        </figure>
       </div>
     </section>
-    <section class="hero-section">
-      <div class="hero-bg">
-        <img
-          src="https://images.unsplash.com/photo-1785970942443-267736041d63?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-          alt="hero-bg" />
-      </div>
-      <section class="hero-content">
-        <div class="heading">
-          <h1>Build animations that feel alive</h1>
-        </div>
-         <div class="sub-heading">
-            <p>A hands-on GSAP course for 2026</p>
-          </div>
-      </section>
-    </section> -->
-  </div>
-  <script type="module" src="/src/main.js"></script>
+  </main>
+  <footer><span>Pull Proof / Independent editions</span><a href="#top">Back to specimens ↑</a></footer>
 </body>
 
 </html>

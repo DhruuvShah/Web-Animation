@@ -1,69 +1,23 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GSAP Awwward Style Scroll Animation</title>
-  </head>
-  <body>
-    <main>
-      <div class="landing-page">
-        <h2>Landing Page</h2>
-      </div>
-      <section class="animation-section">
-        <div class="initial-image">
-          <div class="initial-image-content">
-            <h1>White Desert</h1>
-          </div>
-          <img
-            src="https://images.unsplash.com/photo-1786604455363-5001cd5575b6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-            alt=""
-          />
-        </div>
-        <div class="strip-reveal">
-          <div class="strips">
-            <div class="strip strip-1"></div>
-            <div class="strip strip-2"></div>
-            <div class="strip strip-3"></div>
-          </div>
-        </div>
-        <div class="image-cards-section">
-          <div class="card card1">
-            <img
-              src="https://images.unsplash.com/photo-1786604455362-321b116175a4?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-              alt=""
-            />
-          </div>
-          <div class="card">
-            <img
-              src="https://images.unsplash.com/photo-1726519161022-61bbcce396ca?q=80&w=1123&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-              alt=""
-            />
-          </div>
-          <div class="card">
-            <img
-              src="https://images.unsplash.com/photo-1755644530833-cb40e18d5a31?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-              alt=""
-            />
-          </div>
-        </div>
-        <div class="final-text-reveal">
-          <div class="imagereveal">
-            <img
-              src="https://images.unsplash.com/photo-1761959165302-f75021053512?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-              alt=""
-            />
-          </div>
-          <div class="final-text-reveal-content">
-            <h2>Stanley Stewart</h2>
-          </div>
-        </div>
-      </section>
-      <div class="footer-page">
-        <h2>Footer</h2>
-      </div>
-    </main>
-    <script type="module" src="/src/main.js"></script>
-  </body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#141615"><title>White Desert — A visual set</title></head>
+<body><main>
+<section class="landing-page" id="start" aria-labelledby="show">
+  <div class="mast"><span>White Desert</span><span>Photographic sequence</span></div>
+  <div class="opening"><div class="title-block"><p class="eyebrow">Before the first note</p><h1 id="show">White<br><em>Desert</em></h1></div>
+  <figure class="sleeve"><div class="film"><img src="/frames/0.webp" alt="Performers gathered against a wall in amber light"></div><figcaption>Opening exposure <span>WD / A</span></figcaption></figure></div>
+  <div class="lead-out"><a class="glass" href="#set">Enter the set <span aria-hidden="true">↓</span></a><p>First the room. Then the faces. Then the colour you remember on the way home.</p></div>
+</section>
+<section class="animation-section" id="set" aria-label="The photographic set">
+<div class="initial-image"><div class="initial-image-content"><h2>Room tone</h2></div><img src="/frames/0.webp" alt="An amber-lit gathering beside the stage"></div>
+<div class="strip-reveal" aria-hidden="true"><div class="strips"><div class="strip strip-1"></div><div class="strip strip-2"></div><div class="strip strip-3"></div></div></div>
+<div class="image-cards-section">
+<figure class="card"><img src="/frames/1.webp" alt="Faces silhouetted against the evening sky"><figcaption>01 <i>Last light in the crowd.</i></figcaption></figure>
+<figure class="card"><img src="/frames/2.webp" alt="A figure silhouetted in cool stage light"><figcaption>02 <i>A shoulder cuts the light.</i></figcaption></figure>
+<figure class="card"><img src="/frames/3.webp" alt="A dark audience facing a pool of warm light"><figcaption>03 <i>The room leans in.</i></figcaption></figure>
+</div>
+<div class="final-text-reveal"><div class="imagereveal"><img src="/frames/4.webp" alt="Performers washed in saturated red and blue"></div><div class="final-text-reveal-content"><h2>Stanley Stewart</h2></div></div>
+<div class="readhead glass" aria-hidden="true"><span id="cue">Room tone</span><span class="meter"><b></b></span><span id="count">00%</span></div>
+</section>
+<section class="footer-page" aria-labelledby="end-title"><div class="outro"><p class="eyebrow">After the last note</p><h2 id="end-title">The room<br><em>goes quiet.</em></h2><p>The lights come up. Behind your eyelids, the red stays a little longer.</p><a class="glass" href="#start">Rewind the set <span aria-hidden="true">↑</span></a></div>
+<figure class="afterimage"><img src="/frames/4.webp" alt="A final red-lit frame from the set"><figcaption>Closing exposure <span>WD / B</span></figcaption></figure></section>
+</main><script type="module" src="/src/main.js"></script></body></html>

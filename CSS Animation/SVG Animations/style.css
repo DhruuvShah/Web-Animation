@@ -1,3 +1,134 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Righteous&display=swap");
-:root { --black:#191520; --cream:#fbf3d6; --orange:#ff6038; --purple:#a85cff; --aqua:#3adbc7; }
-* { box-sizing:border-box; margin:0; padding:0; }body{min-width:320px;background:var(--black);color:var(--cream);font-family:"DM Mono",monospace}#app{min-height:100svh;padding:clamp(1rem,2.6vw,2.5rem);display:grid;grid-template-rows:auto 1fr;gap:1.5rem;background:radial-gradient(circle at 10% 0%,#453162 0,transparent 27rem),var(--black)}.page-heading{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:1rem}.eyebrow{grid-column:1/-1;color:var(--aqua);font-size:.62rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase}h1{font-family:"Righteous",Impact,sans-serif;font-size:clamp(2.5rem,5vw,5.5rem);font-weight:400;letter-spacing:-.07em;line-height:.8;text-transform:uppercase}.intro{max-width:27ch;justify-self:end;color:#c9c0d0;font-size:.72rem;line-height:1.5}.animation-grid{min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:.55rem}.animation-card{min-height:13rem;padding:1rem;position:relative;display:grid;grid-template-rows:auto 1fr auto;overflow:hidden;border:2px solid var(--black);box-shadow:5px 5px 0 var(--black)}.card-meta{display:flex;justify-content:space-between;font-size:.57rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase}.card-meta span:first-child{display:grid;width:1.3rem;aspect-ratio:1;place-items:center;border:1px solid currentColor;border-radius:50%}.artwork{min-height:0;display:grid;place-items:center;padding:.5rem 0}.artwork svg{display:block;width:min(88%,31rem);max-height:100%;overflow:visible}h2{font-family:"Righteous",Impact,sans-serif;font-size:clamp(1rem,1.5vw,1.3rem);font-weight:400;letter-spacing:-.03em;text-transform:uppercase}.signature-card{color:var(--cream);background:linear-gradient(145deg,#b0389c,#7338cc)}.ball-card{color:var(--black);background:var(--orange)}.pulse-card{color:var(--black);background:var(--aqua)}.wave-card{color:var(--cream);background:#33305c}.signature-card::after,.wave-card::after{content:"✦";position:absolute;right:1rem;bottom:1rem;font-size:3rem;opacity:.18}.ball-card::after{content:"↗";position:absolute;right:1rem;bottom:.2rem;font-family:serif;font-size:6rem;opacity:.22}.pulse-card::after{content:"◎";position:absolute;right:.5rem;bottom:-1.8rem;font-size:10rem;opacity:.14}.track{stroke:rgba(25,21,32,.4)}.pulse-card .artwork svg{width:min(52%,12rem)}.wave-text{width:min(92%,32rem)!important}.signature{stroke-dasharray:1;stroke-dashoffset:1;animation:svg-path-animation 1.7s ease-out infinite alternate}@keyframes svg-path-animation{to{stroke-dashoffset:0}}.ball{offset-path:path("M10,120 C120,-20 280, 320 390, 30");animation:along-path 2.5s ease-in-out infinite alternate}@keyframes along-path{from{offset-distance:0%}to{offset-distance:100%}}@media(max-width:620px){#app{min-height:auto}.page-heading{grid-template-columns:1fr}.intro{justify-self:start}.animation-grid{grid-template-columns:1fr;grid-template-rows:repeat(4,minmax(13rem,1fr))}}
+@import url("https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Instrument+Sans:wght@400;500;650&display=swap");
+
+* { box-sizing:border-box }
+:root { --paper:#ebe6df; --ink:#241f2b; color:var(--ink); background:var(--paper); font-family:"Instrument Sans",Arial,sans-serif }
+body,h1,p,fieldset { margin:0 }
+main { width:min(1600px,100%); margin:auto; min-height:100svh; padding:clamp(18px,3.5vw,58px); display:flex; flex-direction:column; gap:clamp(14px,3vh,32px) }
+header { display:grid; grid-template-columns:1fr auto; align-items:end; gap:5px 24px }
+header p:first-child,.technique,.note span { font-size:12px; font-weight:650; letter-spacing:.09em; text-transform:uppercase }
+header p:first-child { grid-column:1/-1 }
+h1 { font:400 clamp(54px,min(8.5vw,13vh),140px)/1 "Hedvig Letters Serif",Georgia,serif; letter-spacing:-.075em }
+h1 em { font-weight:400 }
+.instruction { font-size:14px; padding-bottom:8px }
+.folio { border:0; padding:0; display:flex; flex:1; min-width:0; min-height:300px; gap:3px }
+legend,.fold input { position:absolute; width:1px; height:1px; padding:0; clip-path:inset(50%); overflow:hidden }
+.fold {
+  --spine:clamp(58px,7vw,115px);
+  display:grid; grid-template-columns:var(--spine) minmax(0,1fr); position:relative;
+  flex:0 0 var(--spine); min-width:0; overflow:hidden; border-radius:6px 20px 20px 6px;
+  color:var(--letter); background:linear-gradient(110deg,#ffffff14,transparent 40%),var(--tone);
+  box-shadow:inset 1px 1px 2px #fff9,inset -2px -2px 4px #25132142;
+}
+.fold:has(:checked) { flex:1 1 0 }
+.signature-fold { --tone:#843449; --letter:#fff3e0 }
+.ball-fold { --tone:#e3bb7e; --letter:#312835 }
+.pulse-fold { --tone:#263e46; --letter:#e4f5e8 }
+.wave-fold { --tone:#66548b; --letter:#fff1ee }
+.fold label {
+  position:relative; z-index:1; cursor:pointer; display:flex; flex-direction:column; align-items:center;
+  justify-content:space-between; gap:12px; padding:clamp(14px,2vw,32px) 0; min-width:0;
+  background:linear-gradient(90deg,#fff3,#fff1 12%,transparent 32%,#10082021 82%,#ffffff2c);
+  box-shadow:inset 1px 0 1px #fff8,inset -1px 0 #fff4;
+  -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px);
+}
+.fold label span:nth-child(2) { writing-mode:vertical-rl; transform:rotate(180deg); font:400 clamp(22px,2.9vw,48px)/1 "Hedvig Letters Serif",Georgia,serif; letter-spacing:-.045em }
+.swatch { width:15px; height:15px; border-radius:50%; border:1px solid currentColor }
+.fold input:checked + label .swatch { background:currentColor; box-shadow:inset 0 0 0 3px var(--tone) }
+.fold label i { width:24px; height:24px; border:1px solid currentColor; border-radius:50%; display:grid; place-content:center }
+.fold label i::after { content:"+"; font:16px/1 Arial,sans-serif }
+.fold input:checked + label i::after { content:"?" }
+.fold input:focus-visible + label { outline:3px solid currentColor; outline-offset:-6px }
+@media(hover:hover) { .fold label:hover { background-color:#ffffff24 } }
+.inside { visibility:hidden; min-width:0; display:grid; grid-template-rows:auto 1fr auto; align-items:center; padding:clamp(14px,2.8vw,50px); position:relative; overflow:hidden }
+.fold:has(:checked) .inside { visibility:visible }
+.art { display:grid; place-items:center; min-height:0; padding:0 2% }
+.art svg { width:min(100%,75svh); display:block; overflow:visible }
+.pulse-fold .art svg { width:min(50%,30svh) }
+.art .track { stroke:#554044a8 }
+.art .ball { stroke:#502338; stroke-width:1.5px }
+.note { display:flex; align-items:center; justify-content:space-between; gap:14px; padding-top:14px; border-top:1px solid #ffffff59 }
+.note p { font-size:clamp(14px,1.4vw,22px); max-width:30ch; line-height:1.35 }
+.note span { white-space:nowrap }
+@media(prefers-reduced-motion:no-preference) {
+  .fold { transition:flex-grow .42s ease }
+}
+@media(max-width:680px) and (orientation:portrait) {
+  main { padding:16px; gap:12px }
+  header { display:block }
+  header h1 { margin:4px 0 }
+  .instruction { padding-bottom:0 }
+  .folio { flex-direction:column; min-height:330px }
+  .fold { --spine:44px; grid-template-columns:1fr; grid-template-rows:var(--spine) minmax(0,1fr); border-radius:6px 14px 14px 6px }
+  .fold label { flex-direction:row; justify-content:start; padding:0 14px }
+  .fold label span:nth-child(2) { writing-mode:horizontal-tb; transform:none; font-size:22px }
+  .fold label i { margin-left:auto }
+  .inside { padding:12px 15px }
+  .art svg { width:min(85%,50svh); max-height:24svh }
+  .pulse-fold .art svg { width:min(35%,20svh) }
+}
+@media(max-height:480px) and (orientation:landscape) {
+  main { padding:10px 16px; gap:8px }
+  h1 { font-size:38px }
+  .folio { min-height:190px }
+  .inside { padding:10px 16px }
+  .fold { --spine:42px }
+  .fold label { padding:8px 0 }
+  .fold label span:nth-child(2) { font-size:18px }
+}
+.signature {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: svg-path-animation 1.7s ease-out infinite alternate;
+}
+@keyframes svg-path-animation {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.ball {
+  offset-path: path("M10,120 C120,-20 280, 320 390, 30");
+  animation: along-path 2.5s ease-in-out infinite alternate;
+}
+@keyframes along-path {
+  from {
+    offset-distance: 0%;
+  }
+  to {
+    offset-distance: 100%;
+  }
+}
+
+.fold-hint {
+  position:absolute;
+  bottom:clamp(14px,2vw,32px);
+  left:50%;
+  margin-bottom:34px;
+  padding:6px 10px;
+  border:1px solid #fff9;
+  border-radius:12px 12px 12px 3px;
+  background:#302837ec;
+  color:#fff9ed;
+  box-shadow:inset 0 1px 1px #fff4,0 3px 9px #21172938;
+  backdrop-filter:blur(8px);
+  font:500 12px/1.3 "Instrument Sans",Arial,sans-serif;
+  white-space:nowrap;
+  pointer-events:none;
+  opacity:0;
+}
+.fold-hint::before { content:"Click to open" }
+.fold input:checked + label .fold-hint::before { content:"Currently open" }
+.fold:last-child .fold-hint { left:auto; right:50%; border-radius:12px 12px 3px 12px }
+.fold:has(input:focus-visible) { z-index:2; overflow:visible }
+.fold label { border-radius:inherit }
+.fold input:focus-visible + label .fold-hint { opacity:1 }
+.fold input:focus-visible + label .fold-hint::before { content:"Use arrow keys" }
+@media (hover:hover) and (pointer:fine) {
+  .fold:hover { z-index:2; overflow:visible }
+  .fold:hover .fold-hint { opacity:1 }
+}
+@media (prefers-reduced-motion:no-preference) {
+  .fold-hint { transition:opacity 120ms ease-out }
+}
+@media (max-width:680px) and (orientation:portrait) {
+  .fold .fold-hint,.fold:last-child .fold-hint { bottom:calc(100% - 3px); left:auto; right:12px; margin:0; border-radius:12px 12px 3px 12px }
+}

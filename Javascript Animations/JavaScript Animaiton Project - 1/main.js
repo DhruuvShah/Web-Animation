@@ -14,6 +14,37 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (!p2ColLeft) return;
 
+  const cards = [cardAccount, cardRevops, cardFunnel];
+  function markSelection(selected) {
+    for (const card of cards) {
+      const open = card === selected;
+      const control = card.querySelector(".p2-circle-btn");
+      const body = card.querySelector(".p2-card-body");
+      body.id = card.id + "-details";
+      body.inert = !open;
+      control.setAttribute("aria-controls", body.id);
+      control.setAttribute("aria-expanded", String(open));
+      control.setAttribute("aria-label", card.querySelector("h3").innerText.replace(/\s+/g, " ").trim());
+      control.textContent = open ? "\u2713" : "+";
+    }
+  }
+  markSelection(cardFunnel);
+
+  const menu = document.querySelector("#section-menu");
+  menu.addEventListener("click", event => {
+    if (event.target.closest("a")) menu.hidePopover();
+  });
+
+  function openGuideNote() {
+    const section = document.getElementById(location.hash.slice(1));
+    if (section instanceof HTMLDetailsElement) section.open = true;
+  }
+  document.querySelectorAll(".p2-learn-btn").forEach(link => {
+    link.addEventListener("click", () => { document.querySelector(link.hash).open = true; });
+  });
+  window.addEventListener("hashchange", openGuideNote);
+  openGuideNote();
+
   let state = "funnel";
   let busy = false;
   const EASE = "cubic-bezier(.4,0,.2,1)";
@@ -110,6 +141,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function finish(card, nextState) {
+    markSelection(card);
     revealContent(card);
     setTimeout(() => {
       state = nextState;

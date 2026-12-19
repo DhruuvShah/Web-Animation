@@ -15,9 +15,9 @@
     <div class="sound-effect sound-effect-right" aria-hidden="true">メメタ</div>
     <header class="masthead">
       <p class="chapter-mark">Motion study <span>01</span></p>
-      <p class="creator-mark">A bizarre visual field</p>
+      <p class="creator-mark">The animation archive</p>
     </header>
-    <!-- Custom-Cursor -->
+
     <div class="cursor"></div>
     <div class="wrapper" data-trail-zone>
       <div id="trail-layer"></div>
@@ -29,9 +29,85 @@
       </h1>
       <div class="corner-stamp" aria-hidden="true"><span>STAND</span><b>01</b></div>
     </div>
-    <footer class="page-footer"><span>All roads lead to destiny</span><span>← Move your cursor</span></footer>
+    <footer class="page-footer"><a href="#archive">Enter the adventure &darr;</a><span>← Move your cursor</span>
+    </footer>
   </div>
-  <script type="module" src="main.js"></script>
+  <main id="archive" aria-labelledby="chapter">
+    <header class="deck"><a href="#app">&uarr; Cover</a><button type="button" id="audio-switch"
+        aria-pressed="false">Sound off</button>
+      <nav id="parts" aria-label="Select a part"></nav>
+    </header>
+    <div class="spread">
+      <section class="copy">
+        <p id="issue" class="label"></p>
+        <h2 id="chapter"></h2>
+        <p id="synopsis"></p>
+        <a class="guide-link" href="#field-guide">Read field notes &amp; encounter index &darr;</a><label class="label"
+          for="cast">Choose your character</label>
+        <div class="picker"><button id="prev" aria-label="Previous character">&larr;</button><select
+            id="cast"></select><button id="next" aria-label="Next character">&rarr;</button></div>
+      </section>
+      <section tabindex="-1" class="scene" aria-label="Interactive character scene">
+        <div class="folio" aria-hidden="true"></div>
+        <div id="scenery" aria-hidden="true"></div>
+        <div id="wordmark" aria-hidden="true"></div>
+        <img id="power" alt="" draggable="false"><img id="actor" alt="" draggable="false">
+
+        <span id="place"></span><svg id="technique-art" viewBox="0 0 100 100" aria-hidden="true">
+          <path pathLength="1" />
+          <path pathLength="1" />
+        </svg><svg id="current" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <path />
+          <path />
+          <path />
+          <path />
+          <path />
+        </svg><button id="inspect-object" type="button"><span id="scene-object" aria-hidden="true"></span><span>Inspect
+            artifact</span></button>
+        <div class="caption" aria-live="polite"><small id="sequence"></small>
+          <h3 id="subject"></h3>
+          <p id="signature"></p>
+        </div>
+      </section>
+    </div>
+    <div class="console"><label for="charge">Reveal the second layer</label><input id="charge" type="range" min="0"
+        max="100" value="0"><button id="trigger">Activate</button></div>
+    <section id="field-guide" class="fieldbook" aria-label="Chapter field guide">
+      <div>
+        <h3>Field notes</h3>
+        <details id="relic">
+          <summary><span id="object"></span><span><small class="label">Inspect an artifact</small><br><strong
+                id="relic-name"></strong></span></summary>
+          <p id="relic-note"></p>
+        </details>
+        <article>
+          <h4 id="site"></h4>
+          <p id="site-note"></p>
+        </article>
+        <article>
+          <h4 id="technique"></h4>
+          <p id="technique-note"></p>
+        </article>
+      </div>
+      <div>
+        <h3>Encounter index</h3>
+        <table aria-label="Select a character to stage their encounter">
+          <thead>
+            <tr>
+              <th scope="col">No.</th>
+              <th scope="col">Character</th>
+              <th scope="col">Stand / ability</th>
+            </tr>
+          </thead>
+          <tbody id="ledger"></tbody>
+        </table>
+      </div>
+    </section>
+    <footer class="credit">Unofficial fan motion study &middot; Anime and manga portraits via JoJo Wiki &middot; Sound
+      effects by Kenney (CC0)</footer>
+  </main>
+  <script defer src="assets/anime/catalog.js"></script>
+  <script defer src="main.js"></script>
 </body>
 
 </html>

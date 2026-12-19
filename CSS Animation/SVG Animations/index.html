@@ -9,41 +9,53 @@
 </head>
 
 <body>
-    <main id="app" aria-label="SVG animation gallery">
-        <header class="page-heading">
-            <p class="eyebrow">Motion collection · 04</p>
-            <h1>SVG motion studies</h1>
-            <p class="intro">Four small experiments, all moving in their own rhythm.</p>
-        </header>
-        <section class="animation-grid" aria-label="SVG animation examples">
-            <article class="animation-card signature-card">
-                <div class="card-meta"><span>01</span><span>Path drawing</span></div>
-                <div class="artwork"><svg viewBox="0 0 300 120" aria-label="Animated signature line">
+    <main>
+      <header><p>SVG motion studies</p><h1>Motion <em>folds.</em></h1><p class="instruction">Open a fold to explore its movement.</p></header>
+      <fieldset class="folio">
+        <legend>Choose a motion study</legend>
+        <article class="fold signature-fold">
+          <input type="radio" name="study" id="signature" aria-controls="signature-art" checked>
+          <label for="signature"><span class="swatch" aria-hidden="true"></span><span>Signature</span><i aria-hidden="true"></i><small class="fold-hint" aria-hidden="true"></small></label>
+          <div class="inside" id="signature-art">
+            <div class="technique">Stroke dash offset</div>
+            <div class="art"><svg viewBox="0 0 300 120" aria-label="Animated signature line">
                         <path class="signature" pathLength="1" d="M10,80 C60,10 120,120 180,40 S260,10 290,60"
                             fill="none" stroke="#ffff" stroke-width="4" />
                     </svg></div>
-                <h2>Signature</h2>
-            </article>
-            <article class="animation-card ball-card">
-                <div class="card-meta"><span>02</span><span>Motion path</span></div>
-                <div class="artwork"><svg viewBox="0 0 400 150" aria-label="Ball moving along a curved path">
+            <div class="note"><p>A stroke draws itself, then unwinds.</p><span>1.7 s</span></div>
+          </div>
+        </article>
+        <article class="fold ball-fold">
+          <input type="radio" name="study" id="ball" aria-controls="ball-art">
+          <label for="ball"><span class="swatch" aria-hidden="true"></span><span>Along the curve</span><i aria-hidden="true"></i><small class="fold-hint" aria-hidden="true"></small></label>
+          <div class="inside" id="ball-art">
+            <div class="technique">Motion path</div>
+            <div class="art"><svg viewBox="0 0 400 150" aria-label="Ball moving along a curved path">
                         <path class="track" d="M10,120 C120,-20 280, 320 390, 30" fill="none" stroke-width="2" />
                         <circle class="ball" r="10" fill="#e17055" />
                     </svg></div>
-                <h2>Along the curve</h2>
-            </article>
-            <article class="animation-card pulse-card">
-                <div class="card-meta"><span>03</span><span>SVG native</span></div>
-                <div class="artwork"><svg viewBox="0 0 120 120" aria-label="Pulsing circle">
+            <div class="note"><p>A single point follows the bend, slowing at each end.</p><span>2.5 s</span></div>
+          </div>
+        </article>
+        <article class="fold pulse-fold">
+          <input type="radio" name="study" id="pulse" aria-controls="pulse-art">
+          <label for="pulse"><span class="swatch" aria-hidden="true"></span><span>Pulse</span><i aria-hidden="true"></i><small class="fold-hint" aria-hidden="true"></small></label>
+          <div class="inside" id="pulse-art">
+            <div class="technique">Animated radius</div>
+            <div class="art"><svg viewBox="0 0 120 120" aria-label="Pulsing circle">
                         <circle cx="60" cy="60" r="15" fill="#00b894">
                             <animate attributeName="r" values="15;30;15" dur="2s" repeatCount="indefinite" />
                         </circle>
                     </svg></div>
-                <h2>Pulse</h2>
-            </article>
-            <article class="animation-card wave-card">
-                <div class="card-meta"><span>04</span><span>Text on path</span></div>
-                <div class="artwork"><svg class="wave-text" viewBox="0 0 500 60"
+            <div class="note"><p>A circle breathes by changing its radius.</p><span>2 s</span></div>
+          </div>
+        </article>
+        <article class="fold wave-fold">
+          <input type="radio" name="study" id="wave" aria-controls="wave-art">
+          <label for="wave"><span class="swatch" aria-hidden="true"></span><span>Wave type</span><i aria-hidden="true"></i><small class="fold-hint" aria-hidden="true"></small></label>
+          <div class="inside" id="wave-art">
+            <div class="technique">Text on path</div>
+            <div class="art"><svg class="wave-text" viewBox="0 0 500 60"
                         aria-label="Creative Web Developer animated along a wave">
                         <path id="curve" d="M10,40 C130,-10 370,90 490,30" fill="none" /><text font-size="24"
                             fill="#fefefe">
@@ -53,9 +65,10 @@
                             </textPath>
                         </text>
                     </svg></div>
-                <h2>Wave type</h2>
-            </article>
-        </section>
+            <div class="note"><p>A line of type travels along an invisible wave.</p><span>8 s</span></div>
+          </div>
+        </article>
+      </fieldset>
     </main>
 </body>
 

@@ -1,14 +1,115 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>CSS Scroll Driven Animations</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffce41">
+  <title>Peel Parade — Sticker press &amp; desk mates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Climate+Crisis&family=Overpass:wght@400;600;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
 </head>
-<body>
-    <div class="app">
-        <div class="box"></div>
-    </div>
+
+<body id="top">
+  <header><a class="brand" href="#top"><i aria-hidden="true">✳</i> Peel Parade</a><a href="#toolbox">Meet the desk mates <span
+        aria-hidden="true">↘</span></a></header>
+  <main>
+    <section class="billboard" aria-labelledby="product">
+      <p>Pocket sticker press</p>
+      <h1 id="product">Peel Parade<span>.</span></h1>
+      <p class="pitch">A tiny press for excessively juicy stickers.</p>
+      <a class="scroll" href="#press">Scroll to print <span aria-hidden="true">↓</span></a>
+    </section>
+    <section id="press" class="print-run" aria-label="Print the fruit collection">
+      <div class="bench">
+        <div class="machine">
+          <div class="outfeed">
+            <div class="strip">
+              <div><i class="fruit citrus"></i></div>
+              <div><i class="fruit cherry"></i></div>
+              <div><i class="fruit melon"></i></div>
+            </div>
+          </div>
+          <div class="housing">
+            <div class="lid">
+              <div class="roll"></div><b>pp.</b>
+            </div>
+            <div class="face"><strong>Peel Parade</strong><i aria-hidden="true"></i><fieldset class="drive-keys press-keys"><legend>Printer controls</legend><label><input type="radio" name="press-drive" id="press-scroll" checked><span>Scroll</span></label><label><input type="radio" name="press-drive" id="press-print"><span>Print</span></label><label><input type="radio" name="press-drive" id="press-retract"><span>Retract</span></label></fieldset></div>
+            <div class="slot"></div>
+          </div>
+        </div>
+        <div class="captions">
+          <p class="step first"><b>Load the roll.</b><span>Three cuts on one continuous strip.</span></p>
+          <p class="step second"><b>Pull some colour.</b><span>Citrus first. Double cherry next.</span></p>
+          <p class="step third"><b>Peel the lot.</b><span>Melon brings up the rear.</span></p>
+        </div>
+      </div>
+    </section>
+    <section id="sheet" aria-labelledby="sheet-title">
+      <div class="sheet-heading">
+        <p>The finished roll</p>
+        <h2 id="sheet-title">Fruit punch<span>.</span></h2>
+      </div>
+      <fieldset class="sticker-picker"><legend>Pick a sticker for your parcel</legend><div class="proof">
+        <label><input type="radio" name="sticker" id="sun" checked><span class="sample"><i class="fruit citrus"></i></span><strong>Sun wheel</strong></label>
+        <label><input type="radio" name="sticker" id="double"><span class="sample"><i class="fruit cherry"></i></span><strong>Double trouble</strong></label>
+        <label><input type="radio" name="sticker" id="half"><span class="sample"><i class="fruit melon"></i></span><strong>Half moon</strong></label>
+      </div></fieldset>
+      <a class="again" href="#tape">Seal my parcel &darr;</a>
+    </section>
+
+    <section class="toolbox" id="toolbox" aria-labelledby="toolbox-title">
+      <div>
+        <p class="category">The Peel Parade workshop</p>
+        <h2 id="toolbox-title">Desk mates.</h2>
+        <p>The press makes the picture. These two little tools turn it into something worth passing along.</p>
+      </div>
+      <nav aria-label="Workshop contents">
+        <a href="#tape"><span>Ribbon Run</span><small>Pattern tape roller</small><b aria-hidden="true">&searr;</b></a>
+        <a href="#punch"><span>Pip Punch</span><small>Pocket paper punch</small><b aria-hidden="true">&searr;</b></a>
+        <a href="#recipe"><span>Parcel post</span><small>A three-tool recipe</small><b aria-hidden="true">&searr;</b></a>
+      </nav>
+    </section>
+    <section class="tool-story ribbon-story" id="tape" aria-labelledby="tape-title">
+      <div class="sealing-bench">
+        <div class="tool-copy"><p class="category">Pattern tape roller</p><h2 id="tape-title">Ribbon Run.</h2></div>
+        <fieldset class="inks"><legend>Load a tape ink</legend>
+          <label><input name="ink" id="mint" type="radio" checked>Mint</label>
+          <label><input name="ink" id="jam" type="radio">Jam</label>
+          <label><input name="ink" id="blue" type="radio">Blue pop</label>
+        </fieldset>
+        <div class="tape-demo">
+          <div class="carton"><b>Peel Parade</b><span>Handle with peel</span></div>
+          <i class="tape-trail"></i><div class="roller"><i class="spool"></i><b>Ribbon Run</b></div>
+          <fieldset class="drive-keys tape-keys"><legend>Roller controls</legend><label><input type="radio" name="tape-drive" id="tape-scroll" checked><span>Scroll</span></label><label><input type="radio" name="tape-drive" id="tape-seal"><span>Seal</span></label><label><input type="radio" name="tape-drive" id="tape-rewind"><span>Rewind</span></label></fieldset>
+        </div>
+        <p class="tool-note"><span>Scroll or use the roller controls</span><i aria-hidden="true"></i><a href="#punch">Try the punch &darr;</a></p>
+      </div>
+    </section>
+    <section class="tool-story punch-story" id="punch" aria-labelledby="punch-title">
+      <div class="punch-demo"><input class="punch-toggle" type="checkbox" id="cut" aria-label="Punch the paper tag">
+        <div class="punch-base"></div><div class="paper-tag"></div>
+        <div class="spring"></div><label class="plunger" for="cut"><b>pip.</b><small class="press-word">Press me</small><small class="reset-word">Reset</small></label>
+        <div class="cuttings" aria-hidden="true"><i>&#10047;</i><i>&#10047;</i><i>&#10047;</i></div>
+      </div>
+      <div class="tool-copy">
+        <p class="category">Pocket paper punch</p>
+        <h2 id="punch-title">Pip Punch.</h2>
+        <p>Press the jelly cap to cut a blossom from the tag. Your cut-out travels with the finished parcel. Press again to reset.</p>
+      </div>
+    </section>
+    <section class="recipe" id="recipe" aria-labelledby="recipe-title">
+      <div class="mail" aria-hidden="true"><div class="mail-tape"></div><i class="fruit citrus"></i><i class="fruit cherry"></i><i class="fruit melon"></i><i class="parcel-flower">&#10047;</i><span>For you</span></div>
+      <div class="recipe-copy"><p class="category">From the workbench</p><h2 id="recipe-title">Parcel post.</h2>
+        <p>One envelope, one scrap of paper, and a good excuse to send someone a little sunshine.</p>
+        <ol><li><b>Print</b> your chosen sticker and stick it on the front.</li><li><b>Roll</b> your chosen tape across the back flap.</li><li><b>Punch</b> a flower from the scrap and tuck it inside before sealing.</li></ol>
+      </div>
+    </section>
+    <footer class="end"><a class="brand" href="#top">&#10035; Peel Parade</a><a href="#top">Rewind the roll &uarr;</a></footer>
+  </main>
 </body>
+
 </html>
